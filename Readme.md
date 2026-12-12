@@ -5,7 +5,7 @@ School of Computer Science and Engineering, University of Sunderland, UK
 
 PhD , FHEA , IEEE Member
 
-[ORCID](https://orcid.org/0000-0002-3645-1247) · [DBLP](https://dblp.org/pid/390/8963.html) · [LinkedIn](https://www.linkedin.com/in/hazem-eissa-004952b2/)
+[ORCID](https://orcid.org/0000-0002-3645-1247) , [DBLP](https://dblp.org/pid/390/8963.html) , [LinkedIn](https://www.linkedin.com/in/hazem-eissa-004952b2/)
 
 ---
 
