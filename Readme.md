@@ -1,6 +1,7 @@
 # Dr Hazem Eissa - Portfolio
 
 **Lecturer in Computer Science (Robotics), Programme Leader for Computer Systems Engineering**
+
 School of Computer Science and Engineering, University of Sunderland, UK
 
 PhD , FHEA , IEEE Member
@@ -11,7 +12,7 @@ PhD , FHEA , IEEE Member
 
 I am an electronics and robotics engineer working on **swarm robotics and multi-robot systems**: how groups of simple robots can coordinate, explore and make decisions in environments they have never seen before. My work runs from the mathematics of formation control through simulation (MATLAB, CoppeliaSim, ROS/ROS 2) to physical robot testbeds, and I bring the same hands-on approach to teaching, supervision and industry projects.
 
-> This portfolio is being expanded. Project pages, papers, talks and media will be added section by section.
+> This portfolio is being expanded. Project pages, papers, talks, and media will be added section by section.
 
 ## Research interests
 
@@ -24,7 +25,7 @@ I am an electronics and robotics engineer working on **swarm robotics and multi-
 
 ## Featured research: fractal swarm formations
 
-Rigid swarm formations, such as V-shapes or grids, break down in unknown, enclosed spaces. In my PhD I proposed using **fractals** as swarm formations instead. Self-similarity spreads the robots evenly to maximise coverage, and recursiveness lets the formation grow step by step as the environment is discovered.
+Rigid swarm formations, such as V-shapes or grids, break down in unknown, enclosed spaces. In my PhD, I proposed using **fractals** as swarm formations instead. Self-similarity spreads the robots evenly to maximise coverage, and recursiveness lets the formation grow step by step as the environment is discovered.
 
 - Four fractal formations were modelled and simulated: **N-branch tree, Vicsek, Julia set and reverse Julia set**, each with its own growth rules.
 - A **Dynamic Rotation Formation** method lets the swarm change shape when it meets an obstacle or a dead end.
@@ -42,12 +43,12 @@ Rigid swarm formations, such as V-shapes or grids, break down in unknown, enclos
 - **AttenMLP for 3D point cloud classification**, with R. Mohanraj. ICAC 2026
 - **Enhancing Robotic Swarms With Fractal Behaviours to Explore Unknown Enclosed Areas.** H. Eissa, W. J. C. Melis, S. Keates, R. Doncheva. 3rd Medway Engineering Conference, 2018 ([record](https://gala.gre.ac.uk/id/eprint/20987))
 
-Full list: [ORCID](https://orcid.org/0000-0002-3645-1247) · [DBLP](https://dblp.org/pid/390/8963.html)
+Full list: [ORCID](https://orcid.org/0000-0002-3645-1247) , [DBLP](https://dblp.org/pid/390/8963.html)
 
 ## Talks
 
 - **2026: Invited early-career researcher pitch,** *Distributed Swarm Robotics for Exploring Unknown Environments*. Bio-Robotics: From Nature to Reality workshop, Queen's University Belfast
-- **2026: Conference talk,** *TrustV2X*. WINCOM 2026
+- **2026: Conference talk,** *TrustV2X*, WINCOM 2026
 
 ## Teaching and academic leadership
 
